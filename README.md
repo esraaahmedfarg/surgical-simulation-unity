@@ -1,26 +1,42 @@
 # Real-Time Surgical Operation Simulation
 
-A real-time simulation of a surgical operation inside an operating room, built in **Unity (C#)**. Graduation project for the B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
+A real-time simulation of a surgical operation inside an operating room, built in **Unity** with **C#**.
 
-> 🎥 **Demo video:** _[add link here]_
+Graduation project, B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
 
 ## Overview
 
-The project simulates a surgical operation inside an operating room and runs in real time. I built the 3D operating-room environment and the user interface in Unity.
+The project recreates a surgical operation inside an operating room and runs it in real time. It combines a 3D operating-room environment with a user interface, both built in Unity.
 
-_[Add 2 to 3 sentences: what problem the simulation addresses (for example, surgical training), who it is for, and what the user can do in it.]_
+<!-- TODO: add 2 to 3 sentences on the purpose (for example surgical training) and what the user can do in the simulation. -->
 
-## Screenshots
+## Demo
 
-_[Add 2 to 4 screenshots or a GIF here. Put the image files in a `docs/images/` folder and link them like this:]_
+🎥 **Demo video: coming soon.**
 
-```markdown
-![Operating room](docs/images/operating-room.png)
-```
+<!--
+TO ADD THE VIDEO:
+1. Click the pencil icon to edit this file on GitHub.
+2. Drag and drop your video file into the editor (up to 10 MB on a free account).
+3. GitHub inserts a link automatically. Commit the change.
+If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste the link here.
+-->
 
-## My Role
+## Project Information
 
-_[Add 1 to 3 bullets: which parts you personally built, team size, and what you learned.]_
+| | |
+|---|---|
+| **Type** | Graduation project |
+| **Program** | B.Sc. in Biomedical Engineering |
+| **Institution** | Higher Technological Institute, Egypt |
+| **Year** | 2026 |
+| **Grade** | Excellent |
+
+## Features
+
+- Real-time simulation of a surgical operation
+- 3D operating-room environment
+- User interface built in Unity
 
 ## Tech Stack
 
@@ -30,30 +46,22 @@ _[Add 1 to 3 bullets: which parts you personally built, team size, and what you 
 | Language | C# |
 | Domain | Medical simulation, operating-room environment, real-time interaction |
 
-_[Add any other tools or languages you used, such as C++, Python, Blender, or an XR SDK.]_
+## My Contribution
 
-## Features
+- Built the 3D operating-room environment in Unity.
+- Built the user interface in Unity.
 
-- Real-time simulation of a surgical operation
-- 3D operating-room environment
-- User interface built in Unity
+<!-- TODO: add team size and any other parts you worked on. -->
 
-_[Edit this list so it matches exactly what the project does.]_
+## Project Status
 
-## Getting Started
-
-1. Install Unity _[add the exact version you used, shown in `ProjectSettings/ProjectVersion.txt`]_.
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/esraaahmedfarg/surgical-simulation-unity.git
-   ```
-3. Open the project folder from Unity Hub.
-4. Open the main scene _[add scene name]_ and press **Play**.
+Source code and builds are being added to this repository.
 
 ## About the Author
 
 **Israa Ahmed Mahmoud Farag**, Biomedical Engineer and Software Developer (Unity, C#, C++, Python).
+
 Interested in medical device software, medical simulation, and XR/AR development.
 
-- LinkedIn: https://linkedin.com/in/israa-farag-0313b0223
+- LinkedIn: [israa-farag-0313b0223](https://linkedin.com/in/israa-farag-0313b0223)
 - Email: esraaahmedfarg1@gmail.com
