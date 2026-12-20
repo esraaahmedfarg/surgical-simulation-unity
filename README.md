@@ -1,6 +1,6 @@
 # Real-Time Surgical Operation Simulation
 
-A real-time, AI-assisted surgical operation simulation inside an operating room, built in **Unity** with **C#**. Runs on a **VR headset** and on **PC**.
+A real-time, AI-assisted surgical operation simulation inside an operating room, built in **Unity** with **C#**. Runs on a **Meta Quest 2** VR headset and on **PC**.
 
 Individual graduation project, B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
 
@@ -8,7 +8,7 @@ Individual graduation project, B.Sc. in Biomedical Engineering, Higher Technolog
 
 Complex and high-risk operations can change quickly. When a problem appears in the middle of surgery, the team has to decide immediately. Closing the patient and operating again later is often not an option, because not every patient can tolerate a second operation.
 
-This project simulates a surgical operation in real time with **AI guidance for the surgical team**. While the surgeon operates, an assistant wears a VR/smart headset and sees live suggestions from the AI. The goal is to help the team find a solution during the operation, and to reduce the number of patients lost to failed surgeries.
+This project simulates a surgical operation in real time with **AI guidance for the surgical team**. While the surgeon operates, an assistant wears a VR headset and sees live suggestions from the AI. The goal is to help the team find a solution during the operation, and to reduce the number of patients lost to failed surgeries.
 
 ## How It Works
 
@@ -48,7 +48,7 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 - Real-time simulation of a surgical operation
 - 3D operating-room environment
 - User interface built in Unity
-- Runs on a real VR headset and on PC
+- Runs on a Meta Quest 2 VR headset and on PC
 - AI guidance for the surgical team: next-step suggestions, risk warnings, event prediction, and live questions to the AI
 
 ## Tech Stack
@@ -57,8 +57,10 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 |---|---|
 | Engine | Unity |
 | Language | C# |
-| Platforms | VR headset, PC |
+| Platforms | Meta Quest 2 (VR), PC |
 | Domain | Medical simulation, AI-assisted surgery, real-time interaction |
+
+<!-- TODO: add the Unity packages and libraries used (Unity: Window > Package Manager, or open Packages/manifest.json), the AI component type, and any UI tools. -->
 
 ## My Contribution
 
