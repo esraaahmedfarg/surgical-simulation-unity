@@ -1,6 +1,6 @@
 # Real-Time Surgical Operation Simulation
 
-A real-time, AI-assisted surgical operation simulation inside an operating room, built in **Unity** with **C#**. Runs on a **Meta Quest 2** VR headset and on **PC**.
+A real-time, AI-assisted surgical operation simulation inside an operating room, built in **Unity** with **C#**. Designed for the **Meta Quest 2** VR headset and for **PC**.
 
 Individual graduation project, B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
 
@@ -48,27 +48,35 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 - Real-time simulation of a surgical operation
 - 3D operating-room environment
 - User interface built in Unity
-- Runs on a Meta Quest 2 VR headset and on PC
+- VR version for Meta Quest 2 and a PC version
 - AI guidance for the surgical team: next-step suggestions, risk warnings, event prediction, and live questions to the AI
 
 ## Tech Stack
 
 | Area | Tools |
 |---|---|
-| Engine | Unity |
+| Engine | Unity 6 (6000.4.0f1) |
 | Language | C# |
-| Platforms | Meta Quest 2 (VR), PC |
+| VR / XR | XR Interaction Toolkit (with the XR Interaction Simulator sample), OpenXR, Meta Quest support, Oculus XR Plugin, XR Plug-in Management |
+| Input | Unity Input System |
+| Rendering | Universal Render Pipeline (URP) |
+| UI | Unity UI, TextMeshPro |
+| Platforms | Meta Quest 2 (Android build target), PC |
 | Domain | Medical simulation, AI-assisted surgery, real-time interaction |
 
-<!-- TODO: add the Unity packages and libraries used (Unity: Window > Package Manager, or open Packages/manifest.json), the AI component type, and any UI tools. -->
+<!-- TODO: add the type of the AI component (for example a language model through an API) and any UI design tools used. -->
 
 ## My Contribution
 
 This is an individual project. I designed and built it on my own, including the 3D operating-room environment, the user interface, and the VR and PC versions of the simulation.
 
+## Development
+
+Developed with the assistance of AI tools (Claude, ChatGPT, and Gemini).
+
 ## Project Status
 
-The simulation and the AI component are working and are currently in testing and development. Source code and builds are being added to this repository.
+The AI component is in testing and development. The project is currently being updated for compatibility with the latest Unity release. The source code, a demo video, and builds will be added to this repository.
 
 ## About the Author
 
