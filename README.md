@@ -1,14 +1,23 @@
 # Real-Time Surgical Operation Simulation
 
-A real-time simulation of a surgical operation inside an operating room, built in **Unity** with **C#**.
+A real-time simulation of an AI-assisted surgical operation inside an operating room, built in **Unity** with **C#**.
 
 Graduation project, B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
 
 ## Overview
 
-The project recreates a surgical operation inside an operating room and runs it in real time. It combines a 3D operating-room environment with a user interface, both built in Unity.
+Complex and high-risk operations can change quickly. When a problem appears in the middle of surgery, the team has to decide immediately. Closing the patient and operating again later is often not an option, because not every patient can tolerate a second operation.
 
-<!-- TODO: add 2 to 3 sentences on the purpose (for example surgical training) and what the user can do in the simulation. -->
+This project simulates a surgical operation in real time and demonstrates a concept for **AI-assisted surgery**: while the surgeon operates, an assistant wears smart glasses and sees live guidance from an AI system. The goal is to help the surgical team find a solution during the operation, and to reduce the number of patients lost to failed surgeries.
+
+## How It Works
+
+The assistant to the surgeon wears the glasses during the operation. Through them, the assistant can see:
+
+- **Next-step suggestions:** the step the AI recommends performing next in the operation.
+- **Risk warnings:** an alert when the patient's values are about to reach a dangerous level.
+- **Event predictions:** early warnings of sudden events, such as a rise or drop in blood pressure or a cardiac arrest.
+- **Live questions to the AI:** the assistant can ask the AI during the operation what the best action is right now, especially in a high-risk situation where the procedure is difficult.
 
 ## Demo
 
@@ -37,6 +46,7 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 - Real-time simulation of a surgical operation
 - 3D operating-room environment
 - User interface built in Unity
+- Concept of AI guidance for the surgical team: next-step suggestions, risk warnings, event predictions, and live questions
 
 ## Tech Stack
 
@@ -44,7 +54,7 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 |---|---|
 | Engine | Unity |
 | Language | C# |
-| Domain | Medical simulation, operating-room environment, real-time interaction |
+| Domain | Medical simulation, operating-room environment, real-time interaction, AI-assisted surgery |
 
 ## My Contribution
 
