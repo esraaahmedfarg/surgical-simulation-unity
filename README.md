@@ -1,23 +1,25 @@
 # Real-Time Surgical Operation Simulation
 
-A real-time simulation of an AI-assisted surgical operation inside an operating room, built in **Unity** with **C#**.
+A real-time, AI-assisted surgical operation simulation inside an operating room, built in **Unity** with **C#**. Runs on a **VR headset** and on **PC**.
 
-Graduation project, B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
+Individual graduation project, B.Sc. in Biomedical Engineering, Higher Technological Institute, Egypt (2026). **Grade: Excellent.**
 
 ## Overview
 
 Complex and high-risk operations can change quickly. When a problem appears in the middle of surgery, the team has to decide immediately. Closing the patient and operating again later is often not an option, because not every patient can tolerate a second operation.
 
-This project simulates a surgical operation in real time and demonstrates a concept for **AI-assisted surgery**: while the surgeon operates, an assistant wears smart glasses and sees live guidance from an AI system. The goal is to help the surgical team find a solution during the operation, and to reduce the number of patients lost to failed surgeries.
+This project simulates a surgical operation in real time with **AI guidance for the surgical team**. While the surgeon operates, an assistant wears a VR/smart headset and sees live suggestions from the AI. The goal is to help the team find a solution during the operation, and to reduce the number of patients lost to failed surgeries.
 
 ## How It Works
 
-The assistant to the surgeon wears the glasses during the operation. Through them, the assistant can see:
+The assistant to the surgeon wears the headset during the operation. Through it, the assistant sees:
 
 - **Next-step suggestions:** the step the AI recommends performing next in the operation.
 - **Risk warnings:** an alert when the patient's values are about to reach a dangerous level.
 - **Event predictions:** early warnings of sudden events, such as a rise or drop in blood pressure or a cardiac arrest.
 - **Live questions to the AI:** the assistant can ask the AI during the operation what the best action is right now, especially in a high-risk situation where the procedure is difficult.
+
+**PC mode:** the same simulation runs on a PC, so the surgeon and the rest of the team can watch what the headset wearer sees.
 
 ## Demo
 
@@ -35,7 +37,7 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 
 | | |
 |---|---|
-| **Type** | Graduation project |
+| **Type** | Individual graduation project |
 | **Program** | B.Sc. in Biomedical Engineering |
 | **Institution** | Higher Technological Institute, Egypt |
 | **Year** | 2026 |
@@ -46,7 +48,8 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 - Real-time simulation of a surgical operation
 - 3D operating-room environment
 - User interface built in Unity
-- Concept of AI guidance for the surgical team: next-step suggestions, risk warnings, event predictions, and live questions
+- Runs on a real VR headset and on PC
+- AI guidance for the surgical team: next-step suggestions, risk warnings, event prediction, and live questions to the AI
 
 ## Tech Stack
 
@@ -54,18 +57,16 @@ If the file is larger than 10 MB, upload it to YouTube as "Unlisted" and paste t
 |---|---|
 | Engine | Unity |
 | Language | C# |
-| Domain | Medical simulation, operating-room environment, real-time interaction, AI-assisted surgery |
+| Platforms | VR headset, PC |
+| Domain | Medical simulation, AI-assisted surgery, real-time interaction |
 
 ## My Contribution
 
-- Built the 3D operating-room environment in Unity.
-- Built the user interface in Unity.
-
-<!-- TODO: add team size and any other parts you worked on. -->
+This is an individual project. I designed and built it on my own, including the 3D operating-room environment, the user interface, and the VR and PC versions of the simulation.
 
 ## Project Status
 
-Source code and builds are being added to this repository.
+The simulation and the AI component are working and are currently in testing and development. Source code and builds are being added to this repository.
 
 ## About the Author
 
